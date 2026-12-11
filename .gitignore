@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+out/
+*.mp4
+*.wav
+.env
+client_secrets.json
+request.token
+*.token
+.env.*
+!.env.example
