@@ -1,0 +1,30 @@
+{
+  "slug": "example-film",
+  "w": 1080,
+  "h": 1920,
+  "palette": {
+    "bg": "#0b1020",
+    "accent": "#ffd166",
+    "text": "#f5f7fa"
+  },
+  "voice": "en",
+  "scenes": [
+    {
+      "type": "hook",
+      "line": "This tool is free. But is it honest?"
+    },
+    {
+      "type": "cards",
+      "line": "Three checks: license, limits, real render time."
+    },
+    {
+      "type": "verdict",
+      "line": "Verdict: ship it, with the limits stated."
+    },
+    {
+      "type": "cta",
+      "line": "Comment TOOLS for the full sheet."
+    }
+  ],
+  "note": "Generic example. Palette is researched per video theme; never impose one house palette."
+}
