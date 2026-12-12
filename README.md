@@ -32,9 +32,9 @@ No paid APIs. No accounts where avoidable. No "unlimited free" claims repeated w
 
 Parked because of GPU, with entry prices: [PARKED-GPU.md](PARKED-GPU.md) — ComfyUI, Wan2GP, FreeVideo, Z-Image/ERNIE-Image, Qwen3-TTS, NeuTTS.
 Rejected after testing: [REJECTED.md](REJECTED.md) — Cal.com, Chatterbox, Qwen Chat, ToolFK, FreeLLM/OmniRoute, Y2A-Auto, SerpBear, and more.
-Hosted free services, tested in production but quota-dependent: [HOSTED-SERVICES.md](HOSTED-SERVICES.md) — There's An AI For That (100 videos/day observed, 480x864, no watermark), kept deliberately separate from the local stack.
+Hosted free services, tested but quota-dependent: [HOSTED-SERVICES.md](HOSTED-SERVICES.md) — There's An AI For That (100 videos/day observed, 480x864, no watermark) and the Google Colab free tier (Tesla T4 granted at $0; Qwen3-TTS, ComfyUI/SDXL and Z-Image-Turbo proven on it, Wan2GP proof of concept only), kept deliberately separate from the local stack.
 
-Counting, honestly: 33 entries in total — 16 proven sheets above (14 SHIP, 1 conditional, 1 backup), 6 parked-GPU entries, 10 rejected entries, 1 hosted service. A few entries pair two related tools (for example Chatwoot / OpenProject) and count as one case, not two.
+Counting, honestly: 34 entries in total — 16 proven sheets above (14 SHIP, 1 conditional, 1 backup), 6 parked-GPU entries, 10 rejected entries, 2 hosted services. A few entries pair two related tools (for example Chatwoot / OpenProject) and count as one case, not two.
 
 ## Recipes
 
