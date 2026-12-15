@@ -1,7 +1,7 @@
 # Concat
 
 - **Verdict:** SHIP — proven here, scriptable finishing editor
-- **Tested:** 2026-12-06, on a small VM with no GPU (see README for the test bench)
+- **Tested:** 2026-12-06, on a small VM with no GPU (see README for the test bench); updated to 0.2.14 on 2026-12-14, checksum re-verified, MCP answering with 50 tools
 - **Upstream:** https://github.com/jub0t/Concat
 - **License:** AGPL-3.0-or-later
 

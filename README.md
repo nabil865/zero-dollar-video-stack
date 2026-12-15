@@ -4,6 +4,8 @@ A free, local-first video production stack, tested for real on a small VM with *
 
 No paid APIs. No accounts where avoidable. No "unlimited free" claims repeated without checking. If a tool needs a GPU, it says so with the entry price. If a tool broke its promise, it is in [REJECTED.md](REJECTED.md) with receipts.
 
+**Updated 2026-12-15:** [ARSENAL-2026-12-15.md](ARSENAL-2026-12-15.md) — production locks (one-pass voice, frame content map, hook formula), new proven additions (Parallel MCP, Scrapling plain mode, LocalSend, Obsidian, home stream clipper, Lemo catalogue completed to 99 styles, Concat 0.2.14), conditional library, home inventions, and fresh eliminations. Want an AI to install this stack for you? Copy the ready-made prompt in [INSTALL-PROMPT.md](INSTALL-PROMPT.md).
+
 ## The test bench
 
 - Small Linux VM, about 8 GB RAM, 4 shared cores, **no GPU**, software rendering only

@@ -31,3 +31,12 @@ Each of these was checked against its own claims in December 2026. Dates matter:
 
 ## Chatwoot / OpenProject — server weight
 - Chatwoot: open-core MIT, unlimited free agents, but the AI layer is paid plus your own API key, and the server wants 4 GB+ RAM. OpenProject: GPLv3, free Community edition, but a 4-core/4 GB/20 GB server with a 9-container Docker stack. Both are fine products solving problems we do not have; parked until a dedicated VPS and a real team/support need exist.
+
+## Eliminated 2026-12-13 → 15 (tested, with receipts in ARSENAL-2026-12-15.md)
+- **Grok X Search** — needs paid SuperGrok/X Premium or an xAI key; free tier returns no search tool.
+- **Freebuff** — login required, targeted ads on code/prompts.
+- **Magic Hour** — 480p watermark, non-commercial without $19/month.
+- **Golpo ("Goldpocket" in videos)** — free tier is one watermarked minute; commercial from $39.99/month.
+- **GeminiGen/SnapGen** — promise not kept in our test.
+- **Speechma for Arabic** — eliminated; English reserve only.
+- **Third-party Instagram MCP with password/Advanced access** — never on real accounts.
