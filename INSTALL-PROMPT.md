@@ -11,7 +11,7 @@ Install the zero-dollar-video-stack arsenal for me.
 
 Repository: https://github.com/nabil865/zero-dollar-video-stack
 
-1. Clone the repository and read README.md, ARSENAL-2026-12-15.md,
+1. Clone the repository and read README.md, ARSENAL-2026-12-20.md,
    HOSTED-SERVICES.md, PARKED-GPU.md and REJECTED.md before installing
    anything. This repo is a verdicts-and-recipes layer: it does not contain
    the tools' source code. Each tool keeps its own license and upstream
@@ -36,10 +36,12 @@ Repository: https://github.com/nabil865/zero-dollar-video-stack
    - Prefer local/offline tools; never send my private data to a hosted
      free tier.
 
-5. Respect the production locks in ARSENAL-2026-12-15.md: one-pass
-   narration (never line by line), frame content map locked before
-   rendering, hook = viewer's biggest problem with proof before the sixth
-   second, QC frame audit before any publication.
+5. Respect the standards chain and locks in ARSENAL-2026-12-20.md:
+   DFBI → DFBI-VIDEO → Storytelling → Production → Performance before
+   production; one-pass narration (never line by line); frame content
+   map locked before rendering; hook = viewer's biggest problem with
+   proof before the sixth second; exact-piece audit before publication;
+   a prototype is never presented as a result.
 
 6. Prove each install with a real test on my machine (a short render, a
    real extraction, a measured number), not just "--help works". Compare
